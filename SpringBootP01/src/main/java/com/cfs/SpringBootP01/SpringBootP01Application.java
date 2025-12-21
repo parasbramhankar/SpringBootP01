@@ -15,6 +15,7 @@ public class SpringBootP01Application implements CommandLineRunner {
         this.car=car;
     }
 
+
 	public static void main(String[] args) {
         System.out.println("this is main method");
 		SpringApplication.run(SpringBootP01Application.class, args);
